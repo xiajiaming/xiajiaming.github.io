@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plus Guide 免费教程导航：谷歌账号注册、ChatGPT Plus 开通、Gemini 学生优惠、AI 工具和云端开发。每一步配截图，跟着做就行。">
+<link rel="canonical" href="https://xiajiaming.github.io/">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Plus Guide">
+<meta property="og:title" content="免费教程导航 · Plus Guide">
+<meta property="og:description" content="账号订阅、AI 工具和云端开发，13 篇独立向导，选一篇跟着步骤做。">
+<meta property="og:url" content="https://xiajiaming.github.io/">
+<meta property="og:image" content="https://xiajiaming.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plus Guide 免费教程导航，选一篇跟着步骤做">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="免费教程导航 · Plus Guide">
+<meta name="twitter:description" content="账号订阅、AI 工具和云端开发，13 篇独立向导。">
+<meta name="twitter:image" content="https://xiajiaming.github.io/og-image.png">
+<meta name="theme-color" content="#1a73e8">
+<title>免费教程导航 · Plus Guide</title>
+<link rel="preload" href="./assets/pg-heading-900.woff2?v=c11862cc4b" as="font" type="font/woff2" crossorigin>
+<style>
+/* ===== Plus Guide · Base Layout ===== */
+@font-face{font-family:"PG Heading";src:url("./assets/pg-heading-900.woff2?v=c11862cc4b") format("woff2");font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:"PG Mark";src:url("./assets/bricolage-800-sub.woff2?v=5a82399db9") format("woff2");font-weight:800;font-style:normal;font-display:swap}
+:root{
+  color-scheme:light;
+  --ink:#1f1f1f;--text:#3c4043;--muted:#5f6368;--faint:#70757a;
+  --violet:#1a73e8;--violet-dark:#0b57d0;--green:#1e8e3e;
+  --paper:#fff;--soft:#f8fafd;--track:#e8eef7;
+  --lilac:#f3e8fd;--mint:#e6f4ea;--butter:#fef7e0;--sky:#e8f0fe;--peach:#fce8e6;
+  --stk-yellow:#fef7e0;--stk-mint:#e6f4ea;--stk-peach:#fce8e6;--stk-lilac:#f3e8fd;--stk-sky:#e8f0fe;
+  --line:1px solid #dadce0;--line-thin:1px solid #e8eaed;
+  --r-card:20px;--r-big:28px;
+  --font:"Google Sans","Inter","PingFang SC","Microsoft YaHei UI","Noto Sans SC",system-ui,sans-serif;
+  --font-head:"Google Sans","Plus Jakarta Sans","Inter",var(--font);
+  --font-mark:"Google Sans","Plus Jakarta Sans",ui-rounded,system-ui,sans-serif;
+  --ease-pop:cubic-bezier(.3,1.5,.5,1);--ease-out:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,h3{font-family:var(--font-head);font-weight:700;margin:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.skip{position:absolute;left:16px;top:-80px;z-index:50;padding:10px 16px;background:var(--paper);border:var(--line);border-radius:999px;font-weight:700}.skip:focus{top:16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mark{font-family:var(--font-mark);font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.mark i{font-style:normal;color:var(--violet)}
+.sticker{display:inline-block;border:var(--line-thin);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;line-height:1.6;color:var(--ink);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border:var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-weight:600;text-decoration:none;transition:translate .15s ease,box-shadow .15s ease}
+.btn-violet{background:var(--violet);color:#fff}
+.btn-ink{background:var(--ink);color:var(--paper)}
+
+/* header */
+.top .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top .mark{font-size:23px;flex-shrink:0}
+.top-right{display:flex;align-items:center;gap:10px;min-width:0}
+.top nav{display:flex;align-items:center;gap:4px;font-size:15px}
+.top nav a:not(.btn){padding:9px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.top nav a:not(.btn):hover{background:var(--track)}
+.top .btn{min-height:38px;padding:0 16px;font-size:14px;white-space:nowrap}
+
+/* hero */
+.hero{padding-top:64px;padding-bottom:52px;text-align:center}
+.hero h1{font-size:clamp(46px,8vw,96px);line-height:1.08;letter-spacing:-.04em;margin-bottom:22px}
+.hero h1 span{display:block}
+.lead{margin:0 auto 34px;max-width:34em;font-size:19px;line-height:1.8;color:var(--muted)}
+.search{position:relative;width:min(540px,100%);margin:0 auto 28px}
+.search input{width:100%;height:58px;border:var(--line);border-radius:999px;background:var(--paper);padding:0 96px 0 26px;font-size:17px;outline-offset:3px}
+.search input::-webkit-search-cancel-button{display:none}
+.kbd{position:absolute;right:22px;top:50%;translate:0 -50%;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--faint);pointer-events:none}
+.kbd kbd{font:inherit;font-weight:700;color:var(--ink);border:var(--line-thin);border-radius:6px;padding:0 7px;line-height:20px}
+.search:focus-within .kbd{display:none}
+.clear{position:absolute;right:10px;top:50%;translate:0 -50%;width:40px;height:40px;border:0;border-radius:50%;background:none;font-size:22px;line-height:1;color:var(--muted)}
+.clear:hover{background:var(--track);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:780px;margin:0 auto}
+.chips span{display:inline-block}
+.chip{border:var(--line-thin);border-radius:999px;padding:8px 18px;font-size:14.5px;font-weight:600;background:var(--stk-lilac)}
+
+.origin-note{margin-bottom:24px}
+.origin-box{border:var(--line);border-radius:var(--r-card);background:var(--mint);padding:30px}
+.origin-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.origin-title{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.origin-note h2{font-family:var(--font-head);font-size:28px;line-height:1.4;letter-spacing:-.02em}
+.origin-head .btn{min-height:40px;padding:0 16px;font-size:14px}
+.origin-body{display:grid;gap:14px}
+.origin-body p{margin:0;font-size:15px;line-height:1.9;color:var(--text)}
+.origin-body strong,.origin-end strong{color:var(--ink)}
+.origin-body a{color:var(--violet-dark);font-weight:700;text-underline-offset:3px}
+.origin-end{margin:20px 0 0;padding-top:18px;border-top:var(--line-thin);font-size:15px;line-height:1.9;color:var(--text)}
+.risk-note{margin-bottom:48px}
+.risk-box{border:var(--line);border-radius:var(--r-card);background:var(--peach);padding:30px}
+.risk-head{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px}
+.risk-note h2,.risk-note h3{font-family:var(--font-head)}
+.risk-note h2{font-size:28px;line-height:1.4;letter-spacing:-.02em}
+.risk-intro{margin:0 0 24px;font-size:16px;color:var(--text)}
+.risk-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0;counter-reset:risks}
+.risk-list li{min-width:0}
+.risk-list h3{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;font-size:18px;line-height:1.6}
+.risk-list h3::before{counter-increment:risks;content:"0" counter(risks);flex:none;border:var(--line-thin);border-radius:8px;background:var(--stk-yellow);padding:0 7px;font-family:var(--font-mark);font-size:14px;line-height:27px}
+.risk-list p{margin:0;font-size:15px;line-height:1.9;color:var(--text)}
+.risk-list strong{color:var(--ink)}
+.risk-end{margin:24px 0 0;padding-top:18px;border-top:var(--line-thin);font-size:17px;font-weight:700}
+.risk-small{margin:10px 0 0;font-size:13px;line-height:1.8;color:var(--muted)}
+@media (max-width:1000px){.risk-list{grid-template-columns:1fr;gap:22px}}
+@media (max-width:640px){.origin-note{margin-bottom:20px}.origin-box,.risk-box{padding:22px 18px}.origin-note h2,.risk-note h2{font-size:23px}.risk-note{margin-bottom:32px}.risk-intro{font-size:15px}.risk-end{font-size:16px}}
+
+/* ticker */
+.ticker-clip{overflow:hidden;padding:12px 0;margin:-4px 0 48px}
+.ticker{border-block:var(--line);background:var(--stk-yellow);overflow:hidden}
+.ticker-track{display:flex;width:max-content;padding:12px 0}
+.ticker-track span{display:inline-flex;align-items:center;gap:20px;padding:0 20px;font-family:var(--font-head);font-weight:700;font-size:16px;white-space:nowrap}
+.ticker-track svg{width:16px;height:16px;flex:none}
+
+/* start row */
+.start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;padding-bottom:56px}
+.panel{position:relative;border:var(--line);border-radius:var(--r-card);padding:28px;background:var(--paper)}
+.panel-lilac{background:var(--lilac)}
+.panel .stk-top{position:absolute;top:-15px;right:28px}
+.resume{display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.resume small{display:block;font-size:14px;color:var(--faint);margin-bottom:6px}
+.resume strong{display:block;font-family:var(--font-head);font-weight:800;font-size:24px;letter-spacing:-.02em;margin-bottom:16px;line-height:1.35}
+.meter{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700}
+.meter-track{flex:1;height:12px;border-radius:999px;background:var(--track);border:var(--line-thin);overflow:hidden}
+.meter-fill{display:block;height:100%;width:0;background:var(--violet);transition:width 1.2s var(--ease-out)}
+.resume-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.resume-actions span{font-size:12px;color:var(--faint)}
+.resume-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:none;font-size:20px;color:var(--muted)}
+.resume-x:hover{background:var(--track);color:var(--ink)}
+.routes p.title{margin:0 0 18px;font-family:var(--font-head);font-weight:800;font-size:21px;letter-spacing:-.02em}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.route+.route{margin-top:16px}
+.route>em{font-style:normal;font-size:13px;color:var(--muted);width:100%;margin-bottom:-2px}
+.route-step{display:inline-block}
+.route-step a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--paper);border:var(--line-thin);border-radius:999px;padding:6px 14px 6px 6px;font-size:14.5px;font-weight:600}
+.route-step b{width:24px;height:24px;border-radius:50%;background:var(--violet);color:#fff;display:grid;place-items:center;font-size:12px}
+.route-g b{background:var(--green)}
+.dash{height:2px;width:20px;background:repeating-linear-gradient(90deg,var(--muted) 0 5px,transparent 5px 10px)}
+
+/* price note */
+.wrap.price{margin-bottom:8px}
+.ph-plus-price-note{color:var(--faint)!important;margin:0!important}
+.ph-plus-price-note a{color:var(--violet-dark)}
+
+/* sticky bar */
+.bar{position:sticky;top:72px;z-index:20;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:var(--line);margin-bottom:8px}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.mini{position:relative;flex:0 1 300px;min-width:200px}
+.mini input{width:100%;height:42px;border:var(--line);border-radius:999px;padding:0 16px 0 40px;font-size:15px;background:var(--paper)}
+.mini input::-webkit-search-cancel-button{display:none}
+.mini svg{position:absolute;left:14px;top:50%;translate:0 -50%;width:17px;height:17px}
+.count{font-size:14px;color:var(--muted);white-space:nowrap}
+.count button{border:0;background:none;padding:0 0 0 8px;color:var(--violet-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.filters{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.filter{height:40px;padding:0 15px;border:var(--line);border-radius:999px;background:var(--paper);font-size:14px;font-weight:600;transition:translate .15s ease,background .2s ease}
+.filter[aria-pressed=true]{background:var(--ink);color:#fff}
+.filter .n{margin-left:5px;font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
+
+/* sections & cards */
+.section{padding:40px 0 16px;scroll-margin-top:var(--bar,160px)}
+.section-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:26px}
+.section-head h2{font-size:34px;letter-spacing:-.03em}
+.section-head p{margin:0;font-size:15px;color:var(--faint)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:dense;gap:20px}
+.card{position:relative;display:flex;flex-direction:column;min-height:230px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--paper);border:var(--line);border-radius:var(--r-card);padding:26px 24px 22px}
+.card.tall{grid-row:span 2}
+.t-lilac{background:var(--lilac)}.t-mint{background:var(--mint)}.t-butter{background:var(--butter)}.t-sky{background:var(--sky)}.t-peach{background:var(--peach)}
+.card-stk{position:absolute;top:16px;right:18px}
+.card-type{margin:0 0 10px;font-size:13px;color:var(--faint)}
+.card h3{font-size:21px;line-height:1.4;letter-spacing:-.02em;margin:0 0 10px}
+.card:has(.card-stk) h3{padding-right:64px}
+.card:has(.card-stk[data-wide]) h3{padding-right:0;margin-top:26px}
+.card.wide .desc,.card.wide .rec{max-width:40em}
+.card .desc{margin:0 0 16px;font-size:15px;line-height:1.8;color:var(--muted)}
+.card .rec{margin:-4px 0 10px;font-weight:700;color:var(--ink)}
+.card .prereq{margin:auto 0 0;font-size:13px;line-height:1.7;color:var(--faint)}
+.card .prereq b{font-weight:700;color:var(--text)}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;min-height:26px}
+.card-foot time{font-size:12px;color:var(--faint)}
+.seen{display:none;background:var(--stk-mint);font-size:12px;padding:1px 10px}
+.card.visited .seen{display:inline-block}
+.shot{display:block;width:100%;flex:1 1 0;min-height:200px;height:auto;margin:14px 0 -48px;border:var(--line-thin);border-radius:16px;object-fit:cover;object-position:top;transition:translate .35s var(--ease-out)}
+.card:hover .shot{translate:0 -12px}
+.card.tall .prereq{margin-top:0}
+.ask{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;text-align:left;min-height:200px;border:1.5px dashed var(--muted);border-radius:var(--r-card);background:var(--paper);padding:26px 24px}
+.ask strong{font-family:var(--font-head);font-weight:800;font-size:20px}
+.ask small{font-size:14px;line-height:1.7;color:var(--muted)}
+.wide{grid-column:span 2}
+mark{background:var(--stk-yellow);color:inherit;border-radius:4px;padding:0 2px}
+
+/* empty */
+.empty{margin:24px 0 40px;padding:44px 24px;text-align:center;border:1.5px dashed var(--muted);border-radius:var(--r-big);background:var(--soft)}
+.empty h2{font-size:28px;margin:14px 0 6px}
+.empty p{margin:0 0 18px;color:var(--muted)}
+.empty .chips{margin-bottom:22px}
+.empty .chip{background:var(--paper)}
+.empty-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+
+/* faq */
+.faq{background:var(--soft);border-block:var(--line);margin-top:56px}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;padding-top:72px;padding-bottom:72px}
+.faq-q{display:inline-grid;place-items:center;width:56px;height:56px;border:var(--line-thin);border-radius:18px;background:var(--stk-lilac);font-family:var(--font-mark);font-weight:800;font-size:30px;margin-bottom:20px}
+.faq h2{font-size:38px;line-height:1.25;letter-spacing:-.03em;margin-bottom:12px}
+.faq-intro{margin:0;font-size:16px;color:var(--muted)}
+.faq details{border-bottom:var(--line-thin)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 4px;font-size:17px;font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.plus{flex:none;width:32px;height:32px;border:var(--line-thin);border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:20px;line-height:1;transition:rotate .25s ease,background .25s ease}
+.faq details[open] .plus{rotate:45deg;background:var(--stk-yellow)}
+.faq details p{margin:0 4px 20px;font-size:15px;line-height:1.85;color:var(--muted)}
+
+/* help */
+.help{padding-top:72px;padding-bottom:80px}
+.help-box{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;align-items:center;background:var(--violet);color:#fff;border:var(--line);border-radius:var(--r-big);padding:48px 52px}
+.help h2{font-size:40px;line-height:1.25;letter-spacing:-.03em;margin-bottom:14px}
+.help p{margin:0 0 28px;font-size:17px;line-height:1.8;color:#ebe8ff;max-width:32em}
+.help-actions{display:flex;flex-wrap:wrap;gap:12px}
+.qr{margin:0;justify-self:center;background:#fff;border:var(--line);border-radius:22px;padding:14px 14px 10px;color:#1f1f1f}
+.qr img{display:block;width:200px;height:200px;object-fit:contain;border-radius:12px}
+.qr figcaption{margin-top:8px;text-align:center;font-size:13px;font-weight:700}
+
+footer.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-bottom:110px;font-size:13px;line-height:1.8;color:var(--faint)}
+footer.foot .mark{font-size:16px;color:var(--ink)}
+footer.foot p{margin:0;max-width:52em}
+
+/* floating: suggestions (left) + support (right) */
+.float-btn{position:fixed;bottom:20px;z-index:40;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border:var(--line);border-radius:999px;font-weight:600;font-size:14.5px}
+.float-btn svg{width:18px;height:18px}
+.suggest-launch{left:20px;background:var(--paper)}
+.dialog{position:fixed;inset:auto auto 84px 20px;margin:0;width:min(440px,calc(100vw - 40px));max-height:calc(100dvh - 108px);overflow:auto;overscroll-behavior:contain;padding:24px;border:var(--line);border-radius:24px;background:var(--paper);color:var(--ink)}
+.dialog::backdrop{background:rgba(26,24,48,.25)}
+.dialog .x{position:absolute;top:10px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:none;font-size:22px;line-height:1;color:var(--muted)}
+.dialog .x:hover{background:var(--track);color:var(--ink)}
+.dialog h2{font-size:22px;margin:0 36px 6px 0}
+.dialog .intro{font-size:14px;color:var(--text);margin:0 0 14px}
+.scope{position:relative;padding:14px;border:var(--line-thin);border-radius:16px;background:var(--butter);font-size:13px;display:grid;gap:3px}
+.scope span{color:var(--muted)}
+.scope button{justify-self:start;border:0;background:none;padding:4px 0 0;color:var(--violet-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.field{display:grid;gap:6px;margin-top:14px;font-size:13px;font-weight:700}
+.field select,.field input,.field textarea{width:100%;border:var(--line-thin);border-radius:12px;background:var(--paper);font-size:15px;font-weight:400;line-height:1.6;padding:10px 12px}
+.field textarea{resize:vertical;min-height:112px}
+.meta{display:flex;justify-content:space-between;gap:12px;margin-top:7px;font-size:12px;line-height:1.7;color:var(--faint)}
+.honey{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.status{font-size:13px;color:#b3261e;margin:10px 0}.status:empty{display:none}
+.dialog .submit{width:100%;margin-top:14px}
+.dialog .submit:disabled{opacity:.6;cursor:wait}
+.private{font-size:12px;color:var(--faint);margin:10px 0 0;text-align:center}
+.done-box{padding:16px 0 4px}
+.done-box strong{display:inline-block;font-size:18px;margin-bottom:6px}
+.done-box p{color:var(--text);margin:8px 0;overflow-wrap:anywhere}
+.done-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
+.done-links .btn{min-height:38px;padding:0 14px;font-size:13px}
+
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes fadein{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes popin{0%{opacity:0;transform:scale(.94)}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  .in{animation:rise .65s var(--ease-out) both}
+  .d1{animation-delay:.06s}.d2{animation-delay:.14s}.d3{animation-delay:.22s}.d4{animation-delay:.3s}
+  .ticker-track{animation:scroll 40s linear infinite}
+  .ticker:hover .ticker-track{animation-play-state:paused}
+  .faq details[open] p{animation:fadein .25s ease both}
+  .dialog[open]{animation:popin .22s var(--ease-out) both}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* responsive */
+@media (max-width:1000px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .start,.faq .wrap{grid-template-columns:1fr}
+  .faq .wrap{gap:20px}
+  .filters{margin-left:0}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .top .wrap{min-height:60px;gap:8px}.top .mark{font-size:20px}
+  .top nav a:not(.btn){display:none}
+  .top .btn{min-height:34px;padding:0 12px;font-size:12.5px}
+  .bar{top:60px}
+  .hero{padding-top:36px;padding-bottom:36px}
+  .lead{font-size:16px;margin-bottom:24px}
+  .search input{height:52px;font-size:16px;padding-right:56px}
+  .kbd{display:none}
+  .chips{gap:8px}.chip{padding:6px 14px;font-size:14px}
+  .ticker-clip{margin-bottom:30px}
+  .panel{padding:22px 18px}
+  .dash{display:none}
+  .wrap.price{margin-top:8px}
+  .bar .wrap{gap:8px}
+  .mini{flex:1 1 100%}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding-right:16px;scrollbar-width:none;width:100%}
+  .filters::-webkit-scrollbar{display:none}
+  .filter{flex:none}
+  .cards{grid-template-columns:1fr;gap:14px}
+  .card.tall,.wide{grid-row:auto;grid-column:auto}
+  .card{min-height:0;padding:22px 20px 18px}
+  .shot{flex:none;height:200px;min-height:0}
+  .section-head h2{font-size:28px}
+  .faq h2,.help h2{font-size:30px}
+  .help-box{grid-template-columns:1fr;padding:32px 22px}
+  .float-btn span{display:none}
+  .float-btn{padding:0 14px}
+  .suggest-launch{left:12px;bottom:12px}
+  .dialog{left:12px;bottom:72px;width:calc(100vw - 24px);padding:20px}
+  .field input,.field textarea,.field select{font-size:16px}
+}
+</style>
+<link rel="stylesheet" href="./assets/google-theme.css?v=20261120.2">
+<script>try{if(localStorage.getItem("pg-theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+<script src="./assets/i18n-core.js?v=20261120.2" defer></script>
+</head>
+<body>
+<a class="skip" href="#tutorials" data-i18n="idx.skip">跳到教程列表</a>
+
+<header class="top">
+  <div class="wrap in">
+    <a class="mark" href="./" aria-label="Plus Guide 首页" data-i18n-aria="idx.home_aria">plus<i>.</i>guide</a>
+    <div class="top-right">
+      <nav aria-label="站点" data-i18n-aria="idx.nav_aria">
+        <a href="#tutorials" data-i18n="nav.all">全部教程</a>
+        <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        <a class="btn btn-ink" href="#help" data-i18n="nav.ask">进群提问</a>
+      </nav>
+      <div id="pgControls" class="pg-controls"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" aria-labelledby="heroTitle">
+    <h1 id="heroTitle"><span class="in d1" data-i18n="idx.hero_1">别慌，</span><span class="in d2" data-i18n="idx.hero_2">跟着做就行。</span></h1>
+    <p class="lead in d3" data-i18n="idx.hero_lead">开 ChatGPT Plus、领 Gemini 学生优惠、注册谷歌账号……13 篇免费教程，每一步都配截图，做完一步再看下一步。</p>
+    <div class="search in d4" role="search">
+      <label class="sr" for="search" data-i18n="idx.search_label">搜索教程</label>
+      <input id="search" type="search" placeholder="想搞定什么？" autocomplete="off" enterkeyhint="search">
+      <span class="kbd" aria-hidden="true" data-i18n-html="idx.search_kbd">按 <kbd>/</kbd> 搜索</span>
+      <button type="button" class="clear" id="clearHero" aria-label="清空搜索" data-i18n-aria="idx.clear_search" hidden>&times;</button>
+    </div>
+    <div class="chips" aria-label="大家常搜" data-i18n-aria="idx.chips_aria">
+      <span class="tilt-l"><button type="button" class="chip chip-drop" data-q="ChatGPT Plus" data-i18n="idx.chip_1">ChatGPT Plus</button></span>
+      <span class="tilt-r2"><button type="button" class="chip chip-drop" data-q="学生优惠" style="background:var(--stk-yellow)" data-i18n="idx.chip_2">Gemini 学生优惠</button></span>
+      <span class="tilt-l2"><button type="button" class="chip chip-drop" data-q="谷歌" style="background:var(--stk-mint)" data-i18n="idx.chip_3">谷歌账号</button></span>
+      <span class="tilt-r"><button type="button" class="chip chip-drop" data-q="支付宝" style="background:var(--stk-peach)" data-i18n="idx.chip_4">付不了款</button></span>
+      <span class="tilt-l"><button type="button" class="chip chip-drop" data-q="Claude" style="background:var(--stk-sky)" data-i18n="idx.chip_5">Claude 防封</button></span>
+      <span class="tilt-r2"><button type="button" class="chip chip-drop" data-q="Codex" data-i18n="idx.chip_6">Codex 切号</button></span>
+    </div>
+  </section>
+
+  <section class="origin-note wrap" id="origin" aria-labelledby="originTitle">
+    <div class="origin-box">
+      <div class="origin-head">
+        <div class="origin-title">
+          <span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.origin_badge">免费 · 公益 · 开源</span>
+          <h2 id="originTitle" data-i18n="idx.origin_title">为什么做这个免费开源的教程站？</h2>
+        </div>
+        <a class="btn" href="https://github.com/xiajiaming/xiajiaming.github.io" target="_blank" rel="noopener noreferrer" data-i18n="idx.origin_gh_btn">GitHub 开源仓库</a>
+      </div>
+      <div class="origin-body">
+        <p data-i18n-html="idx.origin_p1"><strong>第一，这里的所有教程全部免费、公益、开源</strong>，不收一分钱学费，也不卖账号、不做代充。你在 GitHub 上就能直接搜到这个项目的源码（<a href="https://github.com/xiajiaming/xiajiaming.github.io" target="_blank" rel="noopener noreferrer">xiajiaming/xiajiaming.github.io</a>）。</p>
+        <p data-i18n-html="idx.origin_p2"><strong>第二，为什么要做这件吃力不讨好的事？</strong>我很受梁文锋和 DeepSeek 那种开源精神的触动——AGI 本该是造福全人类的事，不该被高墙和信息差闭塞。但现实是，目前国外的顶尖模型依然领先、官方渠道算下来性价比也很高，唯一的缺点是普通人使用门槛太高。</p>
+        <p data-i18n-html="idx.origin_p3">这道门槛，恰恰给了灰产钻空子的机会。我见过太多人被坑，<strong>包括我自己最早也被骗过</strong>。后来我自己花时间摸了一遍才发现，那些所谓的号商、代充、野鸡中转，做的事情一点技术含量都没有，很多人甚至对 AI 一窍不通，纯粹是靠信息差投机倒把——封号和隐私风险只字不提，售后信用全靠一张嘴，眼里只有快钱。看着这帮人靠制造门槛祸害社区、背离开源精神，我真的很恼火。</p>
+      </div>
+      <p class="origin-end" data-i18n-html="idx.origin_end"><strong>所以我决定自己做点什么，就从最基础的做起。</strong>复杂深奥的技术原理我不懂，大多数普通人其实也不关心——<strong>模型好不好用、价格实在不实在，才是最关键的。</strong>我把注册、改区、开卡、订阅每一步都拆碎了配上截图放在这儿，就是希望大家不用再求号商、不用交智商税，自己动手就能用上好模型。</p>
+    </div>
+  </section>
+
+  <section class="risk-note wrap" id="plus-risk" aria-labelledby="riskTitle">
+    <div class="risk-box">
+      <div class="risk-head">
+        <span class="sticker" style="background:var(--stk-yellow)" data-i18n="idx.risk_badge">付款前先看</span>
+        <h2 id="riskTitle" data-i18n="idx.risk_title">揭露低价 GPT Plus 的套路和骗局</h2>
+      </div>
+      <p class="risk-intro" data-i18n="idx.risk_intro">便宜几十块，可能赔进去的是账号、聊天记录和个人隐私。</p>
+      <ol class="risk-list">
+        <li>
+          <h3 data-i18n="idx.risk_1_title">低于成本的「正规直充」</h3>
+          <p data-i18n-html="idx.risk_1_body">所谓菲区「正规直充」，卖不到 <strong>100 元</strong>，甚至 <strong>60、70 元还带质保</strong>，先提高警惕。按近期约 <strong>105 元</strong>的直充成本估算，再算上网络环境、使用方式等带来的售后风险，长期经营、愿意承担质保的报价通常在 <strong>130 元以上</strong>。80、90 元却说不清充值来源的，要防黑充、退款撤单后销号跑路。</p>
+        </li>
+        <li>
+          <h3 data-i18n="idx.risk_2_title">低价成品号，质保也未必保你</h3>
+          <p data-i18n-html="idx.risk_2_body">不排除少数卖家走量，但低价成品号还可能有这些套路：<strong>读取使用数据，打包出售；保留恢复邮箱等找回方式，用一段时间后找回账号、二次出售；把你的账号额度接入中转站，和你争抢使用。</strong>「质保一个月」不等于账号只归你控制，更不等于隐私有保障，别指望低价和安全两全其美。</p>
+        </li>
+        <li>
+          <h3 data-i18n="idx.risk_3_title">省下的钱，未必够填后面的坑</h3>
+          <p data-i18n-html="idx.risk_3_body">各种贩子出售的服务良莠不齐，别只盯着最低价。掉订阅、账号被找回只是眼前的损失，<strong>聊天记录、工作资料和个人隐私泄露，代价可能远比省下的几十块钱大。</strong>尽量用本人账号，通过官方渠道订阅；不要把敏感资料交给来路不明的成品号。</p>
+        </li>
+      </ol>
+      <p class="risk-end" data-i18n="idx.risk_end">不要贪图小便宜，不然付出的代价，可能远比你省下的要多。</p>
+      <p class="risk-small" data-i18n="idx.risk_small">约 105 元成本、130 元以上售后报价为经验参考，会随汇率、税费和服务条件变化；价格快照可看下方记录。仅凭价格不能判定是否正规，卖得贵也不代表一定可靠。</p>
+    </div>
+  </section>
+
+  <div class="ticker-clip" aria-hidden="true">
+    <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+  </div>
+
+  <section class="start wrap" aria-label="从哪开始" data-i18n-aria="idx.start_aria">
+    <div class="panel resume reveal" id="resumeCard">
+      <button type="button" class="resume-x" id="resumeX" aria-label="不再显示上次看到" data-i18n-aria="idx.resume_close" hidden>&times;</button>
+      <div>
+        <small id="resumeLabel">还没开始？</small>
+        <strong id="resumeTitle">先看「ChatGPT Plus 开通」</strong>
+        <div class="meter"><span class="meter-track" role="img" id="meterLabel" aria-label="已看过 0 篇，共 13 篇"><span class="meter-fill" id="meterFill"></span></span><span id="meterText">看过 0 / 13 篇</span></div>
+      </div>
+      <div class="resume-actions">
+        <a class="btn btn-violet" id="resumeLink" href="./guides/17-plus.html">开始看</a>
+        <span data-i18n="idx.resume_local">记录只存在这个浏览器</span>
+      </div>
+    </div>
+    <div class="panel panel-lilac routes reveal">
+      <span class="stk-top tilt-r" aria-hidden="true"><span class="sticker" style="background:var(--stk-yellow);font-size:13px" data-i18n="idx.routes_badge">第一次来看这里</span></span>
+      <p class="title" data-i18n="idx.routes_title">按这两条路走，基本不会绕弯</p>
+      <div class="route">
+        <em data-i18n="idx.route_gpt_label">想用 ChatGPT</em>
+        <span class="route-step tilt-r2"><a href="./guides/17-plus.html"><b>1</b><span data-i18n="idx.route_gpt_1">ChatGPT Plus 开通</span></a></span>
+      </div>
+      <div class="route route-g">
+        <em data-i18n="idx.route_gem_label">想用 Gemini</em>
+        <span class="route-step tilt-r2"><a href="./guides/28-google-account.html"><b>1</b><span data-i18n="idx.route_gem_1">谷歌账号注册</span></a></span>
+        <span class="dash" aria-hidden="true"></span>
+        <span class="route-step tilt-l2"><a href="./guides/21-google-region.html"><b>2</b><span data-i18n="idx.route_gem_2">谷歌账号改区</span></a></span>
+        <span class="dash" aria-hidden="true"></span>
+        <span class="route-step tilt-r2"><a href="./guides/20-gemini-student.html"><b>3</b><span data-i18n="idx.route_gem_3">Gemini 学生优惠</span></a></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap price">
+<!-- ph-plus-price:start --><p class="ph-plus-price-note" data-i18n-html="idx.price_note" style="font-size:13px;line-height:1.8;color:#636980;margin:12px 0 18px">菲律宾 Plus 月付参考：免税 ₱982.14，约 ¥102.72；含税标价 ₱1100.00。<a href="https://gptsub.linusx.dev/" target="_blank" rel="noopener noreferrer">来源 GPTSub</a> · 记录于 2026-11-16 04:00（北京时间）。此为价格快照，非实时报价。人民币为汇率折算，实际税费与扣款以官方结账页为准。</p><!-- ph-plus-price:end -->
+  </div>
+
+  <div id="barSentinel" aria-hidden="true"></div>
+  <section class="bar" id="bar" aria-label="查找教程" data-i18n-aria="idx.bar_aria">
+    <div class="wrap">
+      <div class="mini">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="search2" data-i18n="idx.search2_label">在列表里搜索</label>
+        <input id="search2" type="search" placeholder="搜索教程" data-i18n-placeholder="idx.search2_placeholder" autocomplete="off" enterkeyhint="search">
+      </div>
+      <span class="count" id="count" role="status" aria-live="polite">共 13 篇，挑一篇开始</span>
+      <div class="filters" role="group" aria-label="按主题筛选" data-i18n-aria="idx.filters_aria">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true"><span data-i18n="idx.filter_all">全部</span><span class="n" data-n="all"></span></button>
+        <button class="filter" type="button" data-filter="account" aria-pressed="false"><span data-i18n="idx.filter_account">账号与订阅</span><span class="n" data-n="account"></span></button>
+        <button class="filter" type="button" data-filter="tools" aria-pressed="false"><span data-i18n="idx.filter_tools">AI 工具</span><span class="n" data-n="tools"></span></button>
+        <button class="filter" type="button" data-filter="coding" aria-pressed="false"><span data-i18n="idx.filter_coding">云端开发</span><span class="n" data-n="coding"></span></button>
+      </div>
+    </div>
+  </section>
+
+  <div id="tutorials" class="wrap">
+    <section class="section" data-section="account" id="account" aria-labelledby="h-account">
+      <div class="section-head reveal">
+        <h2 id="h-account" data-i18n="idx.sec_account_title">账号与订阅</h2>
+        <span class="tilt-l"><span class="sticker pop" style="background:var(--stk-yellow);font-size:14px" data-count="account">6 篇</span></span>
+        <p data-i18n="idx.sec_account_desc">开通、付款和网络准备</p>
+      </div>
+      <div class="cards">
+        <a class="card tall reveal" href="./guides/17-plus.html" data-keywords="免费教程 ChatGPT GPT Plus 菲律宾 订阅 付款 免税 网页直充">
+          <span class="card-stk tilt-l" data-wide><span class="sticker" style="background:var(--stk-lilac)" data-i18n="idx.c_17_badge">约 102.72 元/月</span></span>
+          <p class="card-type" data-i18n="idx.c_17_type">账号开通</p>
+          <h3 data-hl data-i18n="idx.c_17_title">ChatGPT Plus 开通</h3>
+          <p class="desc" data-hl data-i18n="idx.c_17_desc">菲律宾区官方网页直充，约 102.72 元/月。按账户情况分支，从付款、免税地址到生效检查。</p>
+          <p class="prereq" data-i18n-html="idx.c_17_pre"><b>开始前：</b>自己的 ChatGPT 账号和可用支付方式</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+          <img class="shot" src="./assets/shot-plus-pricing.webp?v=a31d99695b" alt="" width="900" height="900" loading="lazy" decoding="async">
+        </a>
+        <a class="card tall t-sky reveal" href="./guides/20-gemini-student.html" data-keywords="免费教程 Gemini Google 谷歌 账号 改区 地区 学生优惠 SheerID 学生认证 12个月 YouTube Premium 9美元 721天">
+          <span class="card-stk tilt-r"><span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.badge_new">新</span></span>
+          <p class="card-type" data-i18n="idx.c_20_type">学生优惠</p>
+          <h3 data-hl data-i18n="idx.c_20_title">Gemini 学生优惠领取</h3>
+          <p class="desc" data-hl data-i18n="idx.c_20_desc">准备好 Google 账号后，检查地区与优惠资格，完成 SheerID 验证、领取免费 Pro，再按需升级。</p>
+          <p class="prereq" data-i18n-html="idx.c_20_pre"><b>开始前：</b>已有可登录的 Google 账号，符合当期活动资格</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-11-01" data-i18n="idx.c_20_time">更新 2026-11-01</time></div>
+          <img class="shot" src="./assets/shot-gemini-offer.webp?v=2bcf1bc43f" alt="" width="900" height="900" loading="lazy" decoding="async">
+        </a>
+        <a class="card reveal" href="./guides/28-google-account.html" data-keywords="免费教程 谷歌 Google Gmail App 手机注册 电脑网页 添加账号 创建 个人账号 邮箱 姓名 生日 密码 二维码 +86 验证">
+          <span class="card-stk tilt-l"><span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.badge_new">新</span></span>
+          <p class="card-type" data-i18n="idx.c_28_type">账号注册</p>
+          <h3 data-hl data-i18n="idx.c_28_title">谷歌账号注册</h3>
+          <p class="desc" data-hl data-i18n="idx.c_28_desc">可选电脑网页或手机 Gmail App 注册，跟着截图添加账号、填写资料，再按提示完成验证和账号检查。</p>
+          <p class="prereq" data-i18n-html="idx.c_28_pre"><b>开始前：</b>可用的电脑浏览器或官方 Gmail App，以及接收验证提示的手机</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-11-01" data-i18n="idx.c_28_time">更新 2026-11-01</time></div>
+        </a>
+        <a class="card t-mint reveal" href="./guides/21-google-region.html" data-keywords="免费教程 谷歌 Google 账号 改区 地区 国家 关联地区 免税州 俄勒冈 表单 美国">
+          <span class="card-stk tilt-r"><span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.badge_new">新</span></span>
+          <p class="card-type" data-i18n="idx.c_21_type">账号准备</p>
+          <h3 data-hl data-i18n="idx.c_21_title">谷歌账号改区</h3>
+          <p class="desc" data-hl data-i18n="idx.c_21_desc">账号关联地区不是美国时，走官方表单提交改区：IP 复查、免税州、原因勾选，等邮件生效。</p>
+          <p class="prereq" data-i18n-html="idx.c_21_pre"><b>开始前：</b>可登录的本人 Google 账号和教程要求的网络环境</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-10-25" data-i18n="idx.c_21_time">更新 2026-10-25</time></div>
+        </a>
+        <a class="card t-butter reveal" href="./guides/29-pixel-ai-pro.html" data-keywords="免费教程 Google 谷歌 AI Pro Gemini 六个月 会员 领取 Pixel 认证 老号 两步验证 取消续费 反重力 Antigravity 家庭共享">
+          <span class="card-stk tilt-l"><span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.badge_new">新</span></span>
+          <p class="card-type" data-i18n="idx.c_29_type">会员领取</p>
+          <h3 data-hl data-i18n="idx.c_29_title">Pixel 渠道：Google AI Pro 六个月（学生认证之外最稳，15 元）</h3>
+          <p class="desc" data-hl data-i18n="idx.c_29_desc">用注册一年以上的谷歌老号完成 Pixel 认证，拿到领取链接后绑卡订阅六个月会员，再改密码、换验证器、取消自动续费。</p>
+          <p class="prereq" data-i18n-html="idx.c_29_pre"><b>开始前：</b>谷歌老号（最好注册一年以上）、Visa 或 Mastercard，以及 15 元认证积分</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-11-12" data-i18n="idx.c_29_time">更新 2026-11-12</time></div>
+        </a>
+        <a class="card reveal" href="./guides/13-claude-account-env.html" data-keywords="免费教程 Claude 账号 封号 防封 设备位置 时区 线路 代理 TUN 分流 DNS WebRTC 邮件追踪器 KYC 支付">
+          <p class="card-type" data-i18n="idx.c_13_type">环境配置</p>
+          <h3 data-hl data-i18n="idx.c_13_title">Claude 账号环境配置</h3>
+          <p class="desc" data-hl data-i18n="idx.c_13_desc">从设备位置、出口线路到代理痕迹、身份与支付，按顺序把整套环境对齐一遍。</p>
+          <p class="prereq" data-i18n-html="idx.c_13_pre"><b>开始前：</b>可登录的 Claude 账号，能核对设备与网络设置</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" data-section="tools" id="tools" aria-labelledby="h-tools">
+      <div class="section-head reveal">
+        <h2 id="h-tools" data-i18n="idx.sec_tools_title">AI 工具</h2>
+        <span class="tilt-r"><span class="sticker pop" style="background:var(--stk-mint);font-size:14px" data-count="tools">6 篇</span></span>
+        <p data-i18n="idx.sec_tools_desc">模型管理、智能体、本地 API 与项目迁移</p>
+      </div>
+      <div class="cards">
+        <a class="card tall t-lilac reveal" href="./guides/12-magpie.html" data-keywords="免费教程 Magpie yetone 模型 网关 订阅 API Claude Codex Context 上下文 路由">
+          <p class="card-type" data-i18n="idx.c_12_type">模型管理</p>
+          <h3 data-hl data-i18n="idx.c_12_title">Magpie 安装与模型切换</h3>
+          <p class="desc" data-hl data-i18n="idx.c_12_desc">添加 API 或订阅来源，给 AI 工具选择模型，检查用量和上下文占用。</p>
+          <p class="prereq" data-i18n-html="idx.c_12_pre"><b>开始前：</b>可用的模型 API 或受支持的订阅来源</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+          <img class="shot" src="./assets/shot-magpie-picker.webp?v=d69c3df064" alt="" width="900" height="900" loading="lazy" decoding="async">
+        </a>
+        <a class="card reveal" href="./guides/04-muse-invite.html" data-keywords="免费教程 Muse 智能体 邀请 奖励">
+          <p class="card-type" data-i18n="idx.c_04_type">智能体</p>
+          <h3 data-hl data-i18n="idx.c_04_title">Muse 智能体邀请与使用</h3>
+          <p class="desc" data-hl data-i18n="idx.c_04_desc">完成注册、兑换邀请奖励，了解使用入口与需要本人确认的操作。</p>
+          <p class="prereq" data-i18n-html="idx.c_04_pre"><b>开始前：</b>年满 18 岁、收信邮箱和可完成预授权的银行卡</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+        </a>
+        <a class="card t-mint reveal" href="./guides/26-chatgpt-account-switch.html" data-keywords="免费教程 ChatGPT OpenAI CockpitTools Codex 多账号 账号切换 OAuth 登录 额度 切号">
+          <p class="card-type" data-i18n="idx.c_26_type">账号切换</p>
+          <h3 data-hl data-i18n="idx.c_26_title">ChatGPT / Codex 账号切换</h3>
+          <p class="desc" data-hl data-i18n="idx.c_26_desc">用 CockpitTools 添加并授权自己的 ChatGPT 账号，一键切换 Codex 登录，核对目标账号的额度。</p>
+          <p class="prereq" data-i18n-html="idx.c_26_pre"><b>开始前：</b>需要切换的本人 OpenAI 账号和 Codex 客户端</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-10-31" data-i18n="idx.c_26_time">更新 2026-10-31</time></div>
+        </a>
+        <a class="card wide reveal" href="./guides/16-antigravity.html" data-keywords="免费教程 Antigravity 反重力 Gemini 本地 API 反代 OpenAI 兼容 OAuth">
+          <p class="card-type" data-i18n="idx.c_16_type">本地 API</p>
+          <h3 data-hl data-i18n="idx.c_16_title">Antigravity 本地 API</h3>
+          <p class="desc" data-hl data-i18n="idx.c_16_desc">把 Antigravity Tools 接成本地 OpenAI 兼容接口，给客户端和编辑器调用。</p>
+          <p class="prereq" data-i18n-html="idx.c_16_pre"><b>开始前：</b>可用的 Antigravity 账号与本地运行环境</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+        </a>
+        <a class="card t-butter reveal" href="./guides/14-claude-to-codex.html" data-keywords="免费教程 Claude Codex 封号 数据迁移 备份 导出 导入 会话 记忆 项目 交接">
+          <p class="card-type" data-i18n="idx.c_14_type">数据迁移</p>
+          <h3 data-hl data-i18n="idx.c_14_title">Claude 被封后迁移到 Codex</h3>
+          <p class="desc" data-hl data-i18n="idx.c_14_desc">按数据来源备份项目与记录，导入 Codex，补齐记忆并核对接手结果。</p>
+          <p class="prereq" data-i18n-html="idx.c_14_pre"><b>开始前：</b>原项目文件、可导出的记录和 Codex 使用环境</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+        </a>
+        <a class="card wide t-sky reveal" href="./guides/27-gemini-proxy.html" data-keywords="免费教程 Gemini Google 谷歌 账号管理 多账号 Antigravity Manager 反重力 反代 API Cherry Studio">
+          <p class="card-type" data-i18n="idx.c_27_type">账号管理与本地 API</p>
+          <h3 data-hl data-i18n="idx.c_27_title">Gemini 账号管理与反代</h3>
+          <p class="desc" data-hl data-i18n="idx.c_27_desc">用 Antigravity Manager 添加谷歌账号、启用反代服务，将 Gemini 接入 Cherry Studio 等客户端。</p>
+          <p class="prereq" data-i18n-html="idx.c_27_pre"><b>开始前：</b>可授权的本人 Google 账号和一个 API 客户端</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span><time datetime="2026-10-31" data-i18n="idx.c_27_time">更新 2026-10-31</time></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" data-section="coding" id="coding" aria-labelledby="h-coding">
+      <div class="section-head reveal">
+        <h2 id="h-coding" data-i18n="idx.sec_coding_title">云端开发</h2>
+        <span class="tilt-l2"><span class="sticker pop" style="background:var(--stk-sky);font-size:14px" data-count="coding">1 篇</span></span>
+        <p data-i18n="idx.sec_coding_desc">在服务器上运行编码工具</p>
+      </div>
+      <div class="cards">
+        <a class="card wide t-sky reveal" href="./guides/11-grok-orca.html" data-keywords="免费教程 Grok Bot Orca Tailscale Claude Code 远程 手机 云电脑">
+          <p class="card-type" data-i18n="idx.c_11_type">远程会话</p>
+          <h3 data-hl data-i18n="idx.c_11_title">Grok Bot 云电脑运行 Claude Code</h3>
+          <p class="desc" data-hl data-i18n="idx.c_11_desc">通过 Orca 和 Tailscale 从电脑、手机连接云端会话，配置更新后的恢复。</p>
+          <p class="prereq" data-i18n-html="idx.c_11_pre"><b>开始前：</b>支持云电脑的 Grok 账号和 Claude Code 使用资格</p>
+          <div class="card-foot"><span class="sticker seen" data-i18n="idx.seen">看过</span></div>
+        </a>
+        <button class="ask reveal" type="button" data-suggest-new>
+          <span class="tilt-l"><span class="sticker" style="background:var(--stk-peach)" data-i18n="idx.ask_badge">还缺什么？</span></span>
+          <strong data-i18n="idx.ask_title">想看的教程这里没有</strong>
+          <small data-i18n="idx.ask_desc">留个建议，说说你想搞定什么。涉及 VPN 的内容不提供教学。</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="empty" id="empty" hidden>
+      <span class="tilt-r"><span class="sticker" style="background:var(--stk-peach);font-size:14px" data-i18n="idx.empty_badge">没找到</span></span>
+      <h2 data-i18n="idx.empty_title">这个词没有对应的教程</h2>
+      <p data-i18n="idx.empty_desc">换个说法试试，或者看看大家常搜的：</p>
+      <div class="chips" aria-label="常用关键词" data-i18n-aria="idx.empty_chips_aria">
+        <span class="tilt-l2"><button type="button" class="chip" data-q="ChatGPT">ChatGPT</button></span>
+        <span class="tilt-r2"><button type="button" class="chip" data-q="Gemini">Gemini</button></span>
+        <span class="tilt-l2"><button type="button" class="chip" data-q="Claude">Claude</button></span>
+        <span class="tilt-r2"><button type="button" class="chip" data-q="Codex">Codex</button></span>
+      </div>
+      <div class="empty-actions">
+        <button class="btn btn-ink" type="button" id="clearAll" data-i18n="idx.empty_all">查看全部教程</button>
+        <button class="btn" type="button" data-suggest-new data-i18n="idx.empty_suggest">提个新教程建议</button>
+      </div>
+    </section>
+  </div>
+
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="faq-q" aria-hidden="true">?</span>
+        <h2 id="faqTitle" data-i18n-html="idx.faq_title">开始前，<br>你可能想问</h2>
+        <p class="faq-intro" data-i18n="idx.faq_intro">先弄清要准备什么，再进对应的教程。</p>
+      </div>
+      <div>
+        <details class="reveal"><summary><span data-i18n="idx.faq_1_q">教程是免费的吗？还会产生哪些费用？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_1_a">本站教程免费阅读。模型订阅、服务器及其他第三方服务可能收费；是否开通、价格和续费规则，以对应平台当前页面为准。</p></details>
+        <details class="reveal"><summary><span data-i18n="idx.faq_2_q">第一次来，应该从哪篇开始？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_2_a">按眼前的任务选：开通订阅或准备支付，先看“账号与订阅”；配置模型、管理账号或迁移记录，看“AI 工具”；需要在服务器运行编码工具，看“云端开发”。卡片里的“开始前”列出了主要准备条件。</p></details>
+        <details class="reveal"><summary><span data-i18n="idx.faq_3_q">手机可以操作吗？需要准备电脑吗？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_3_a">手机可以阅读全部教程。涉及安装桌面工具、配置本地接口或迁移项目的步骤，通常需要电脑；云端开发还需要可登录的服务器。进入教程后，先看准备步骤再开始。</p></details>
+        <details class="reveal"><summary><span data-i18n="idx.faq_4_q">“看过”和“上次看到”会上传我的记录吗？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_4_a">这两项记录只保存在当前浏览器的本地存储中，不会上传到本站服务器。它们表示你打开过哪篇教程；教程内的步骤进度由各篇独立保存。换浏览器、清除网站数据或使用无痕模式后，记录可能不再保留。</p></details>
+        <details class="reveal"><summary><span data-i18n="idx.faq_5_q">价格、资格或软件界面与教程不同，怎么办？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_5_a">第三方活动、价格和软件界面可能变化，以官方当前说明和自己账号显示的结果为准。不要为了照搬教程填写不实资料；先核对资格、版本与完整报错，再决定是否继续。</p></details>
+        <details class="reveal"><summary><span data-i18n="idx.faq_6_q">做到一半卡住了，去哪里问？</span><span class="plus" aria-hidden="true">+</span></summary><p data-i18n="idx.faq_6_a">可以直接加入我们的 Telegram 交流群一起讨论，也可以扫码添加本人。提问时请说明教程名称、做到第几步和报错内容（截图前注意遮挡邮箱、密码、验证码和支付信息）。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="help wrap" id="help" aria-labelledby="helpTitle">
+    <div class="help-box reveal">
+      <div>
+        <h2 id="helpTitle" data-i18n-html="idx.help_title">做到一半卡住了？<br>进群讨论就行。</h2>
+        <p data-i18n="idx.help_desc">如果有任何不懂的地方，欢迎加入我们的 Telegram 交流群一起讨论。提问时说清教程名、做到第几步、软件版本和报错，截图前先遮住邮箱、密钥、验证码和支付信息。</p>
+        <div class="help-actions">
+          <a class="btn btn-light-pill" href="https://t.me/+jgZw-5DzVAw0YzJl" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_tg">加入 Telegram 交流群</a>
+          <a class="btn btn-ghost-pill" href="https://github.com/xiajiaming/xiajiaming.github.io" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_gh">GitHub 开源仓库</a>
+        </div>
+      </div>
+      <figure class="qr">
+        <a href="./assets/contact-qr.png" target="_blank" rel="noopener noreferrer" aria-label="查看添加本人 Telegram 二维码大图" data-i18n-aria="idx.qr_view_aria">
+          <img src="./assets/contact-qr.png" alt="添加本人 Telegram 二维码" data-i18n-alt="idx.qr_alt" width="200" height="200" loading="lazy" decoding="async">
+        </a>
+        <figcaption data-i18n="idx.qr_caption">扫码添加本人 Telegram</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="mark">plus<i>.</i>guide</span>
+    <p data-i18n="idx.footer_note">教程免费开源；第三方平台、服务器和订阅可能收费。服务条件、价格及可用功能以对应平台为准。</p>
+  </div>
+    <p class="translation-note" data-i18n="shell.translation_note">译文由机器生成，截图保留原文。</p>
+</footer>
+
+<!-- 教程建议（左下） -->
+<button class="float-btn suggest-launch" id="suggestionLaunch" type="button" aria-haspopup="dialog" aria-controls="suggestionDialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/><path d="M8 8h8M8 12h5"/></svg><span data-i18n="idx.sug_launch">教程建议</span></button>
+<dialog class="dialog" id="suggestionDialog" aria-labelledby="suggestionTitle" aria-describedby="suggestionIntro">
+  <button class="x" id="suggestionClose" type="button" aria-label="关闭建议区" data-i18n-aria="idx.sug_close">&times;</button>
+  <h2 id="suggestionTitle" data-i18n="idx.sug_title">一起把教程做得更好</h2>
+  <p class="intro" id="suggestionIntro" data-i18n="idx.sug_intro">哪篇教程需要优化？还想看什么新教程？把建议留在这里。</p>
+  <div class="scope"><strong data-i18n="idx.sug_scope_warn">涉及 VPN 的内容不提供教学。</strong><span data-i18n="idx.sug_scope_help">操作和配置有任何不懂，欢迎进群讨论。</span><button type="button" id="suggestionGroup" data-i18n="idx.sug_scope_btn">打开交流群 / 联系本人</button></div>
+  <form id="suggestionForm">
+    <label class="field"><span data-i18n="idx.sug_cat_label">建议类型</span><select id="suggestionCategory" name="category"><option value="improve" data-i18n="idx.sug_cat_improve">优化现有教程</option><option value="new" data-i18n="idx.sug_cat_new">想看新教程</option></select></label>
+    <label class="field" id="suggestionTutorialField"><span data-i18n="idx.sug_tut_label">哪篇教程需要优化？</span><select id="suggestionTutorial" name="tutorial" required><option value="" data-i18n="idx.sug_tut_placeholder">请选择一篇教程</option></select></label>
+    <label class="field" id="suggestionTopicField" hidden><span data-i18n="idx.sug_topic_label">你想看什么教程？</span><input id="suggestionTopic" name="title" type="text" minlength="2" maxlength="80" autocomplete="off" placeholder="例如：如何整理 AI 对话记录" data-i18n-placeholder="idx.sug_topic_placeholder" disabled></label>
+    <label class="field"><span id="suggestionMessageLabel">哪里不清楚，建议怎样改？</span><textarea id="suggestionMessage" name="message" rows="5" minlength="10" maxlength="1500" required placeholder="写下具体步骤、需要补充的内容，或你希望完成的事情。至少 10 个字。" data-i18n-placeholder="idx.sug_msg_placeholder"></textarea></label>
+    <div class="meta"><span data-i18n="idx.sug_meta">不需要留下联系方式，请勿填写密码、验证码或密钥。</span><span id="suggestionCount">0 / 1500</span></div>
+    <label class="honey" aria-hidden="true">Website<input name="website" id="suggestionWebsite" type="text" tabindex="-1" autocomplete="off"></label>
+    <p class="status" id="suggestionStatus" role="status" aria-live="polite"></p>
+    <button class="btn btn-violet submit" id="suggestionSubmit" type="submit">提交建议</button>
+    <p class="private" data-i18n="idx.sug_private">建议仅保存在本地或通过 GitHub / Telegram 反馈。</p>
+  </form>
+  <div class="done-box" id="suggestionSuccess" role="status" hidden>
+    <span class="sticker" style="background:var(--stk-mint)" data-i18n="idx.sug_done_badge">收到啦</span><br>
+    <strong data-i18n="idx.sug_done_title">建议已收到，谢谢你。</strong>
+    <p id="suggestionDoneDesc" data-i18n="idx.sug_done_desc">已保存至本地记录；你也可以在 GitHub Issues 或 Telegram 交流群进一步沟通。</p>
+    <p id="suggestionReference"></p>
+    <div class="done-links">
+      <a class="btn" href="https://github.com/xiajiaming/xiajiaming.github.io/issues/new" target="_blank" rel="noopener noreferrer" data-i18n="idx.sug_done_issue">前往 GitHub Issue</a>
+      <a class="btn" href="https://t.me/+jgZw-5DzVAw0YzJl" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_tg">加入 Telegram 交流群</a>
+    </div>
+    <button type="button" class="btn" id="suggestionAgain" data-i18n="idx.sug_again">再提一条建议</button>
+  </div>
+</dialog>
+
+<!-- 交流群与本人联系方式（右下） -->
+<button class="float-btn support-btn" id="supportBtn" type="button" aria-label="交流群与本人联系方式" data-i18n-aria="idx.support_aria" aria-expanded="false" aria-controls="supportPanel"><i aria-hidden="true">?</i><span data-i18n="idx.support_btn">有不会的？进群讨论</span></button>
+<div class="support-panel" id="supportPanel" hidden>
+  <button class="x" id="supportClose" type="button" aria-label="关闭" data-i18n-aria="common.close">&times;</button>
+  <h3 data-i18n="idx.support_title">有问题？进群一起讨论</h3>
+  <p data-i18n="idx.support_desc">加入我们的 Telegram 交流群进行讨论，或扫码添加本人联系方式。</p>
+  <a class="support-qr-box" href="./assets/contact-qr.png" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/contact-qr.png" alt="添加本人 Telegram 二维码" data-i18n-alt="idx.qr_alt" loading="lazy" decoding="async">
+    <span data-i18n="idx.qr_caption">扫码添加本人 Telegram</span>
+  </a>
+  <a class="tg" href="https://t.me/+jgZw-5DzVAw0YzJl" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_tg">加入 Telegram 交流群</a>
+</div>
+
+<script>
+/* ===== 教程列表：搜索、筛选、高亮、网址状态、看过记录、多语言同步 ===== */
+(() => {
+  const $ = id => document.getElementById(id);
+  const t = (key, params) => (window.PGI18N ? window.PGI18N.tUI(key, params) : key);
+  const inputs = [$('search'), $('search2')];
+  const countEl = $('count'), bar = $('bar');
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const sections = [...document.querySelectorAll('[data-section]')];
+  const cards = [...document.querySelectorAll('.card')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const store = {
+    get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  let category = 'all';
+  const total = cards.length;
+
+  // Store original searchable Chinese text on cards so searching works in both active language & original terms
+  cards.forEach(c => {
+    c.dataset.origSearch = [...c.querySelectorAll('[data-hl]')].map(el => el.textContent).join(' ');
+  });
+
+  function updateSectionCounts() {
+    sections.forEach(sec => {
+      const n = sec.querySelectorAll('.card').length;
+      const el = document.querySelector(`[data-n="${sec.dataset.section}"]`); if (el) el.textContent = n;
+      const stk = document.querySelector(`[data-count="${sec.dataset.section}"]`); if (stk) stk.textContent = t('idx.section_count', { n });
+    });
+    document.querySelector('[data-n="all"]').textContent = total;
+  }
+
+  function updateTicker() {
+    const ticker = $('ticker');
+    const star = '<svg viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 2l2.6 6.9L22 12l-7.4 3.1L12 22l-2.6-6.9L2 12l7.4-3.1z"/></svg>';
+    const names = cards.map(c => (c.querySelector('h3').dataset.raw || c.querySelector('h3').textContent).replace(/[：:].*/, ''));
+    ticker.innerHTML = names.concat(names).map(n => `<span>${n.replace(/[<&]/g, '')}${star}</span>`).join('');
+  }
+
+  const hlEls = cards.flatMap(c => [...c.querySelectorAll('[data-hl]')]);
+  function syncRawHighlights() {
+    hlEls.forEach(el => { el.dataset.raw = el.textContent; });
+  }
+  syncRawHighlights();
+  updateSectionCounts();
+  updateTicker();
+
+  function highlight(words) {
+    const pattern = words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    hlEls.forEach(el => {
+      const raw = el.dataset.raw;
+      if (!pattern) { el.textContent = raw; return; }
+      const frag = document.createDocumentFragment();
+      let end = 0;
+      for (const m of raw.matchAll(new RegExp(pattern, 'gi'))) {
+        frag.append(document.createTextNode(raw.slice(end, m.index)));
+        const mark = document.createElement('mark'); mark.textContent = m[0]; frag.append(mark);
+        end = m.index + m[0].length;
+      }
+      frag.append(document.createTextNode(raw.slice(end)));
+      el.replaceChildren(frag);
+    });
+  }
+
+  function query() { return inputs[0].value; }
+  function setQuery(value, from) { inputs.forEach(i => { if (i !== from) i.value = value; }); }
+
+  function refresh(fromUser) {
+    const q = query().trim();
+    const words = q.toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    let count = 0;
+    sections.forEach(section => {
+      let visible = 0;
+      section.querySelectorAll('.card').forEach(card => {
+        const text = ([...card.querySelectorAll('[data-hl]')].map(el => el.dataset.raw).join(' ') + ' ' + card.dataset.origSearch + ' ' + card.dataset.keywords).toLocaleLowerCase();
+        card.hidden = !(category === 'all' || category === section.dataset.section) || !words.every(w => text.includes(w));
+        if (!card.hidden) visible++;
+      });
+      section.hidden = visible === 0;
+      count += visible;
+    });
+    highlight(words);
+    const filtered = count !== total;
+    if (filtered) {
+      countEl.innerHTML = `${t('idx.count_filtered', { count })}<button type="button" id="resetInline">${t('idx.count_reset')}</button>`;
+      $('resetInline').addEventListener('click', resetAll);
+    } else {
+      countEl.textContent = t('idx.count_all', { total });
+    }
+    $('empty').hidden = count > 0;
+    $('clearHero').hidden = !q;
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === category)));
+    const url = new URL(location.href);
+    q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+    url.hash = category === 'all' ? '' : category;
+    history.replaceState(null, '', url.pathname + url.search + url.hash);
+    if (fromUser) {
+      const top = $('tutorials').getBoundingClientRect().top + scrollY - bar.offsetHeight - 8;
+      if (scrollY > top || fromUser === 'jump') scrollTo({ top, behavior: reduce.matches ? 'auto' : 'smooth' });
+    }
+  }
+  function resetAll() { setQuery(''); category = 'all'; refresh(true); inputs[1].focus({ preventScroll: true }); }
+
+  inputs.forEach(input => {
+    input.addEventListener('input', () => { setQuery(input.value, input); refresh(input === inputs[1]); });
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && input.value) { e.preventDefault(); setQuery(''); refresh(); }
+      if (e.key === 'Enter') { e.preventDefault(); refresh('jump'); const first = cards.find(c => !c.hidden); if (first && input.value.trim()) setTimeout(() => first.focus({ preventScroll: true }), reduce.matches ? 0 : 450); }
+    });
+  });
+  filters.forEach(b => b.addEventListener('click', () => { category = b.dataset.filter; refresh(true); }));
+  document.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => { setQuery(b.dataset.q); category = 'all'; refresh('jump'); }));
+  $('clearHero').addEventListener('click', () => { setQuery(''); refresh(); inputs[0].focus(); });
+  $('clearAll').addEventListener('click', resetAll);
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) || document.querySelector('dialog[open]')) return;
+    e.preventDefault();
+    const heroVisible = inputs[0].getBoundingClientRect().bottom > 0;
+    const target = heroVisible ? inputs[0] : inputs[1];
+    target.focus(); target.select();
+  });
+
+  const setBar = () => document.documentElement.style.setProperty('--bar', (bar.offsetHeight + 84) + 'px');
+  setBar(); addEventListener('resize', setBar);
+
+  // 看过记录 + 上次看到
+  const savedSeen = store.get('pg-seen');
+  const seen = savedSeen && typeof savedSeen === 'object' && !Array.isArray(savedSeen) ? savedSeen : {};
+  function updateSeen() {
+    let n = 0;
+    cards.forEach(c => { const v = !!seen[c.getAttribute('href')]; c.classList.toggle('visited', v); if (v) n++; });
+    $('meterText').textContent = t('idx.meter_text', { n, total });
+    $('meterLabel').setAttribute('aria-label', t('idx.meter_aria', { n, total }));
+    requestAnimationFrame(() => { $('meterFill').style.width = Math.round(n / total * 100) + '%'; });
+    const last = store.get('pg-last');
+    const lastCard = cards.find(c => c.getAttribute('href') === last);
+    const showResume = lastCard && !store.get('pg-resume-off');
+    $('resumeX').hidden = !showResume;
+    if (showResume) {
+      $('resumeLabel').textContent = t('idx.resume_last');
+      $('resumeTitle').textContent = lastCard.querySelector('h3').dataset.raw;
+      $('resumeLink').href = last;
+      $('resumeLink').textContent = t('idx.resume_continue');
+    } else {
+      $('resumeLabel').textContent = t(n ? 'idx.resume_some' : 'idx.resume_none');
+      $('resumeTitle').textContent = t('idx.resume_default_title');
+      $('resumeLink').href = './guides/17-plus.html';
+      $('resumeLink').textContent = t('idx.resume_start');
+    }
+  }
+  function remember(href) {
+    seen[href] = Date.now();
+    store.set('pg-seen', seen); store.set('pg-last', href); store.set('pg-resume-off', false);
+    updateSeen();
+  }
+  cards.forEach(c => {
+    c.addEventListener('click', () => remember(c.getAttribute('href')));
+    c.addEventListener('auxclick', e => { if (e.button === 1) remember(c.getAttribute('href')); });
+  });
+  document.querySelectorAll('.route-step a, #resumeLink').forEach(a => a.addEventListener('click', () => remember(a.getAttribute('href'))));
+  $('resumeX').addEventListener('click', () => { store.set('pg-resume-off', true); updateSeen(); });
+  addEventListener('pageshow', updateSeen);
+  updateSeen();
+
+  function restoreUrl() {
+    const params = new URLSearchParams(location.search), hash = location.hash.slice(1);
+    setQuery(params.get('q') || '');
+    category = filters.some(b => b.dataset.filter === hash) ? hash : 'all';
+    refresh();
+  }
+  addEventListener('hashchange', restoreUrl);
+  addEventListener('popstate', restoreUrl);
+  restoreUrl();
+
+  let examples = t('idx.search_examples').split('|');
+  let w = 0, i = 0, back = false, wait = 6, timer = null;
+  function tick() {
+    const input = inputs[0];
+    if (document.activeElement === input || input.value) { input.placeholder = t('idx.search_placeholder'); return; }
+    if (wait > 0) { wait--; return; }
+    const word = examples[w % examples.length] || '';
+    if (!back) { i++; if (i >= word.length) { back = true; wait = 18; } }
+    else { i--; if (i <= 0) { back = false; w = (w + 1) % examples.length; wait = 4; } }
+    input.placeholder = t('idx.search_try_prefix') + word.slice(0, i);
+  }
+  function syncTyping() {
+    examples = t('idx.search_examples').split('|');
+    w = 0; i = 0; back = false; wait = 2;
+    clearInterval(timer);
+    if (!reduce.matches) timer = setInterval(tick, 95);
+    else inputs[0].placeholder = t('idx.search_placeholder');
+  }
+  reduce.addEventListener?.('change', syncTyping);
+  syncTyping();
+
+  /* ===== 教程建议与交流群浮窗 ===== */
+  const launch = $('suggestionLaunch'), dialog = $('suggestionDialog'), form = $('suggestionForm');
+  const sugCategory = $('suggestionCategory'), tutorial = $('suggestionTutorial'), topic = $('suggestionTopic'), message = $('suggestionMessage');
+  const submit = $('suggestionSubmit'), status = $('suggestionStatus');
+  const supportBtn = $('supportBtn'), supportPanel = $('supportPanel'), supportClose = $('supportClose');
+  const vpn = /vpn|翻墙|科学上网|梯子|机场|代理节点|代理服务器|搭建代理|购买节点|节点购买/i;
+  let requestId = null, sending = false;
+
+  const tutOptions = [];
+  cards.forEach(card => {
+    const option = document.createElement('option');
+    option.value = card.dataset.tutorial || card.getAttribute('href').split('/').pop().replace(/\.html$/, '');
+    option.textContent = card.querySelector('h3').dataset.raw || card.querySelector('h3').textContent;
+    tutorial.append(option);
+    tutOptions.push({ card, option });
+  });
+
+  function syncCategory() {
+    const isNew = sugCategory.value === 'new';
+    $('suggestionTutorialField').hidden = isNew; tutorial.required = !isNew; tutorial.disabled = isNew;
+    $('suggestionTopicField').hidden = !isNew; topic.required = isNew; topic.disabled = !isNew;
+    $('suggestionMessageLabel').textContent = t(isNew ? 'idx.suggest_msg_new' : 'idx.suggest_msg_improve');
+    status.textContent = ''; requestId = null;
+  }
+  function changed() { requestId = null; status.textContent = ''; $('suggestionCount').textContent = `${message.value.length} / 1500`; }
+  function openSuggest(kind) {
+    if (kind && !form.hidden) { sugCategory.value = kind; syncCategory(); }
+    dialog.showModal(); launch.setAttribute('aria-expanded', 'true');
+  }
+  launch.addEventListener('click', () => openSuggest());
+  document.querySelectorAll('[data-suggest-new]').forEach(b => b.addEventListener('click', () => openSuggest('new')));
+  $('suggestionClose').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { launch.setAttribute('aria-expanded', 'false'); launch.focus({ preventScroll: true }); });
+  sugCategory.addEventListener('change', syncCategory);
+  form.addEventListener('input', changed);
+  $('suggestionAgain').addEventListener('click', () => { form.reset(); $('suggestionSuccess').hidden = true; form.hidden = false; syncCategory(); changed(); sugCategory.focus(); });
+
+  function setSupportOpen(open) {
+    supportPanel.hidden = !open;
+    supportBtn.setAttribute('aria-expanded', String(open));
+    if (open) supportClose.focus({ preventScroll: true });
+  }
+  supportBtn.addEventListener('click', () => setSupportOpen(supportPanel.hidden));
+  supportClose.addEventListener('click', () => { setSupportOpen(false); supportBtn.focus({ preventScroll: true }); });
+  $('suggestionGroup').addEventListener('click', () => { dialog.close(); setSupportOpen(true); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !supportPanel.hidden) { setSupportOpen(false); supportBtn.focus({ preventScroll: true }); }
+  });
+
+  function saveSuggestionLocal(payload) {
+    const ref = 'LOCAL-' + (crypto.randomUUID ? crypto.randomUUID().slice(0, 8) : Math.random().toString(16).slice(2, 10)).toUpperCase();
+    try {
+      const list = JSON.parse(localStorage.getItem('pg-local-suggestions') || '[]');
+      list.push({ ...payload, reference: ref, created_at: new Date().toISOString() });
+      localStorage.setItem('pg-local-suggestions', JSON.stringify(list));
+    } catch (e) {}
+    return ref;
+  }
+
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (sending || !form.reportValidity()) return;
+    if (message.value.trim().length < 10) { status.textContent = t('idx.suggest_err_short'); message.focus(); return; }
+    if (vpn.test((sugCategory.value === 'new' ? topic.value : '') + '\n' + message.value)) { status.textContent = t('idx.suggest_err_vpn'); return; }
+    requestId ||= (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()));
+    const payload = { request_id: requestId, category: sugCategory.value, tutorial: tutorial.value, title: sugCategory.value === 'new' ? topic.value.trim() : '', message: message.value.trim(), website: $('suggestionWebsite').value };
+    sending = true; submit.disabled = true; submit.textContent = t('idx.suggest_sending'); status.textContent = '';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    try {
+      const response = await fetch('/api/suggestions', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'PlusGuideSuggestions' }, body: JSON.stringify(payload), credentials: 'same-origin', redirect: 'error', signal: controller.signal });
+      const ct = response.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) throw new Error('STATIC_FALLBACK');
+      const result = await response.json();
+      if (!response.ok || !result.ok) {
+        if (response.status === 404 || response.status === 405) throw new Error('STATIC_FALLBACK');
+        throw new Error(result.message || t('idx.suggest_err_generic'));
+      }
+      form.hidden = true; $('suggestionSuccess').hidden = false;
+      $('suggestionReference').textContent = t('idx.suggest_ref', { ref: result.reference });
+    } catch (error) {
+      if (error.message === 'STATIC_FALLBACK' || error.message === 'Failed to fetch' || error.name === 'TypeError') {
+        const ref = saveSuggestionLocal(payload);
+        form.hidden = true; $('suggestionSuccess').hidden = false;
+        $('suggestionDoneDesc').textContent = t('idx.suggest_local_saved');
+        $('suggestionReference').textContent = t('idx.suggest_ref', { ref });
+      } else {
+        status.textContent = error.name === 'AbortError' ? t('idx.suggest_err_timeout') : error.message || t('idx.suggest_err_generic');
+      }
+    } finally { clearTimeout(timeout); sending = false; submit.disabled = false; submit.textContent = t('idx.suggest_submit'); }
+  });
+  syncCategory();
+
+  window.__pgApplyIndexLang = function () {
+    document.title = t('idx.meta_title');
+    const descMeta = document.querySelector('meta[name="description"]');
+    if (descMeta) descMeta.setAttribute('content', t('idx.meta_desc'));
+    syncRawHighlights();
+    updateSectionCounts();
+    updateTicker();
+    updateSeen();
+    refresh(false);
+    syncTyping();
+    tutOptions.forEach(({ card, option }) => {
+      option.textContent = card.querySelector('h3').dataset.raw || card.querySelector('h3').textContent;
+    });
+    syncCategory();
+    if (!sending) submit.textContent = t('idx.suggest_submit');
+  };
+})();
+</script>
+</body>
+</html>

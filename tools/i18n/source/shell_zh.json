@@ -1,0 +1,14 @@
+{
+  "shell.home_aria": "Plus Guide 首页",
+  "shell.steps_aria": "本篇步骤",
+  "shell.toc_aria": "步骤目录",
+  "shell.progress_aria": "教程进度",
+  "shell.help_aria": "帮助",
+  "shell.price_aria": "价格快照参考",
+  "shell.loading": "正在加载内容……如果这行字一直在，说明页面脚本没跑起来，刷新一次试试。",
+  "ctrl.lang_error": "语言包加载失败，请检查网络后重新选择语言。",
+  "shell.price_1": "菲律宾 Plus 月付参考：免税 ₱982.14，约 ¥102.55；含税标价 ₱1100.00。<a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">来源 GPTSub</a> · 记录于 2026-11-03 04:00（北京时间）。此为价格快照，非实时报价。人民币为汇率折算，实际税费与扣款以官方结账页为准。",
+  "idx.price_note": "菲律宾 Plus 月付参考：免税 ₱982.14，约 ¥102.72；含税标价 ₱1100.00。<a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">来源 GPTSub</a> · 记录于 2026-11-16 04:00（北京时间）。此为价格快照，非实时报价。人民币为汇率折算，实际税费与扣款以官方结账页为准。",
+  "idx.risk_small": "约 105 元成本、130 元以上售后报价为经验参考，会随汇率、税费和服务条件变化；价格快照可看下方记录。仅凭价格不能判定是否正规，卖得贵也不代表一定可靠。",
+  "shell.translation_note": "译文由机器生成，截图保留原文。"
+}
