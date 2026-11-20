@@ -178,6 +178,28 @@ html[data-theme="dark"] .btn-primary {
   border-color: var(--ink);
 }
 
+/* Source credit appears before navigation, including before guide access panels. */
+.source-credit {
+  margin: 0;
+  padding: 10px 24px;
+  background: var(--accent-soft);
+  color: var(--ink);
+  border-bottom: var(--line);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.source-credit a {
+  color: var(--accent-ink);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .source-credit { padding: 10px 16px; font-size: 13px; }
+}
+
 /* Header & Navigation */
 .top {
   background: rgba(255, 255, 255, 0.88);

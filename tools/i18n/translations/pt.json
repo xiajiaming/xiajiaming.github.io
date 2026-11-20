@@ -309,7 +309,9 @@
     "shell.price_aria": "Referência de preços registrados",
     "shell.loading": "Carregando o conteúdo… Se esta mensagem continuar aparecendo, o script da página não foi executado. Atualize a página e tente novamente.",
     "ctrl.lang_error": "Falha ao carregar o pacote de idioma. Verifique a conexão e selecione o idioma novamente.",
-    "shell.price_1": "Referência mensal do Plus nas Filipinas: ₱982.14 sem impostos, aproximadamente ¥102.55; preço anunciado com impostos: ₱1100.00. <a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte: GPTSub</a> · Registrado em 2026-11-03 04:00 (horário de Pequim). Este é um registro de preço, não uma cotação em tempo real. O valor em RMB é uma conversão cambial; os impostos e o valor cobrado dependem da página oficial de pagamento."
+    "shell.price_1": "Referência mensal do Plus nas Filipinas: ₱982.14 sem impostos, aproximadamente ¥102.55; preço anunciado com impostos: ₱1100.00. <a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">Fonte: GPTSub</a> · Registrado em 2026-11-03 04:00 (horário de Pequim). Este é um registro de preço, não uma cotação em tempo real. O valor em RMB é uma conversão cambial; os impostos e o valor cobrado dependem da página oficial de pagamento.",
+    "shell.source_credit": "Créditos: o código-fonte e a inspiração deste site vêm do criador Evan26Ma. Agradecemos ao autor por compartilhar.",
+    "shell.source_project": "Projeto original"
   },
   "units": {
     "S3400": "MCP fronteira com Host / Client / Server",

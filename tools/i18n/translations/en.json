@@ -309,7 +309,9 @@
     "shell.loading": "If this line is still there, indicating that the page script is not running, refresh a try.",
     "ctrl.lang_error": "The language packet failed to load, please re-select the language after checking the network.",
     "shell.price_1": "Monthly Plus price reference for the Philippines: ₱982.14 excluding tax, approximately ¥102.55; listed price including tax: ₱1100.00. <a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">Source: GPTSub</a> · Recorded on 2026-11-03 04:00 (Beijing time). This is a dated price snapshot. The RMB amount is a currency conversion; actual taxes and charges are determined by the official checkout.",
-    "shell.translation_note": "Translations are machine generated; screenshots keep their original language."
+    "shell.translation_note": "Translations are machine generated; screenshots keep their original language.",
+    "shell.source_credit": "Credits: this site’s source code and inspiration come from creator Evan26Ma. Thank you for sharing.",
+    "shell.source_project": "Original project"
   },
   "units": {
     "S1200": "It's the end of your desktop, and it's connected to your API relay service.",

@@ -195,7 +195,7 @@
   async function loadUILang(lang) {
     if (lang === 'zh-CN') return true;
     if (window.__PG_I18N_UI[lang] && window.__PG_I18N_UI[lang]['__loaded']) return true;
-    const ok = await loadScript(`${ASSETS_BASE}i18n/ui/${encodeURIComponent(lang)}.js?v=20261120.2`);
+    const ok = await loadScript(`${ASSETS_BASE}i18n/ui/${encodeURIComponent(lang)}.js?v=20261120.3`);
     if (ok && window.__PG_I18N_UI[lang]) {
       window.__PG_I18N_UI[lang]['__loaded'] = true;
       return true;
@@ -206,7 +206,7 @@
   async function loadGuideLang(stem, lang) {
     if (!stem || lang === 'zh-CN') return true;
     if (window.__PG_I18N_GUIDES[stem] && window.__PG_I18N_GUIDES[stem][lang]) return true;
-    const ok = await loadScript(`${ASSETS_BASE}i18n/guides/${encodeURIComponent(stem)}/${encodeURIComponent(lang)}.js?v=20261120.2`);
+    const ok = await loadScript(`${ASSETS_BASE}i18n/guides/${encodeURIComponent(stem)}/${encodeURIComponent(lang)}.js?v=20261120.3`);
     return !!(ok && window.__PG_I18N_GUIDES[stem] && window.__PG_I18N_GUIDES[stem][lang]);
   }
 

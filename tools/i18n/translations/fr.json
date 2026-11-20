@@ -309,7 +309,9 @@
     "shell.loading": "Je suis en train de charger le contenu... si cette lettre est toujours là, indiquant que le script de la page n'a pas fonctionné, renouvellez une fois pour toutes.",
     "ctrl.lang_error": "L'emballage de langues a échoué, veuillez revoir la langue après avoir vérifié le réseau.",
     "shell.price_1": "Prix mensuel indicatif de Plus aux Philippines : ₱982.14 hors taxes, soit environ ¥102.55 ; prix affiché TTC : ₱1100.00. <a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">Source : GPTSub</a> · Relevé le 2026-11-03 à 04:00 (heure de Pékin). Il s’agit du prix à cette date, pas d’une cotation en temps réel. Le montant en RMB est une conversion ; les taxes et débits réels sont fixés lors du paiement officiel.",
-    "shell.translation_note": "Les textes sont traduits automatiquement ; les captures conservent leur langue d’origine."
+    "shell.translation_note": "Les textes sont traduits automatiquement ; les captures conservent leur langue d’origine.",
+    "shell.source_credit": "Remerciements : le code source et l’inspiration de ce site proviennent du créateur Evan26Ma. Merci pour ce partage.",
+    "shell.source_project": "Projet d’origine"
   },
   "units": {
     "S1400": "Génération d'images: en activant la fonction de correspondance dans les paramètres, une image peut être générée directement dans le dialogue après avoir accédé au modèle d'image.",

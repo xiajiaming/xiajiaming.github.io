@@ -309,7 +309,9 @@
     "shell.loading": "Wenn die Zeile weiterläuft, um zu zeigen, dass das Skript der Seite nicht ausgeführt wurde, dann versuchen Sie es erneut.",
     "ctrl.lang_error": "Die Sprachenpakete laden fehl, überprüfen Sie das Netzwerk und wählen Sie die Sprache erneut aus.",
     "shell.price_1": "Monatlicher Richtpreis für Plus auf den Philippinen: ₱982.14 ohne Steuern, etwa ¥102.55; angezeigter Preis mit Steuern: ₱1100.00. <a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">Quelle: GPTSub</a> · Erfasst am 2026-11-03 um 04:00 (Pekinger Zeit). Dies ist eine datierte Preisaufnahme. Der RMB-Betrag ist eine Währungsumrechnung; tatsächliche Steuern und Abbuchungen bestimmt die offizielle Zahlungsseite.",
-    "shell.translation_note": "Die Texte sind maschinell übersetzt; Screenshots behalten ihre Originalsprache."
+    "shell.translation_note": "Die Texte sind maschinell übersetzt; Screenshots behalten ihre Originalsprache.",
+    "shell.source_credit": "Danksagung: Quellcode und Inspiration dieser Website stammen vom Creator Evan26Ma. Vielen Dank für die Veröffentlichung.",
+    "shell.source_project": "Ursprüngliches Projekt"
   },
   "units": {
     "S0200": "US Residential IP Wizard (Home Broadband Static Residential)",

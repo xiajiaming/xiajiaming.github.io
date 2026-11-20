@@ -309,7 +309,9 @@
     "shell.loading": "正在載入內容……如果這行字一直在，說明頁面指令碼沒跑起來，重新整理一次試試。",
     "ctrl.lang_error": "語言包載入失敗，請檢查網路後重新選擇語言。",
     "shell.price_1": "菲律賓 Plus 月付參考：免稅 ₱982.14，約 ¥102.55；含稅標價 ₱1100.00。<a href=\"https://gptsub.linusx.dev/\" target=\"_blank\" rel=\"noopener noreferrer\">來源 GPTSub</a> · 記錄於 2026-11-03 04:00（北京時間）。此為價格快照，非實時報價。人民幣為匯率折算，實際稅費與扣款以官方結賬頁為準。",
-    "shell.translation_note": "譯文由機器產生，截圖保留原文。"
+    "shell.translation_note": "譯文由機器產生，截圖保留原文。",
+    "shell.source_credit": "來源致謝：本站原始碼與靈感來自 UP 主 Evan26Ma，感謝原作者分享。",
+    "shell.source_project": "原專案網址"
   },
   "units": {
     "S0000": "谷歌賬號註冊",

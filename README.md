@@ -7,6 +7,15 @@
 >
 > **GitHub 开源仓库 / Repository**：[https://github.com/xiajiaming/xiajiaming.github.io](https://github.com/xiajiaming/xiajiaming.github.io)
 
+## 来源与致谢 / Credits
+
+本站源码与灵感来自 UP 主 **Evan26Ma** 的原始项目，感谢原作者分享。
+
+- 原作者 GitHub：[https://github.com/Evan26Ma](https://github.com/Evan26Ma)
+- 原项目地址：[https://github.com/Evan26Ma/chatgpt-plus-guide](https://github.com/Evan26Ma/chatgpt-plus-guide)
+
+原项目地址来自本地保存的来源记录；2026-11-20 核实时返回 404。原作者主页仍可访问。本仓库继续整理和维护该项目，并补充多语言内容。
+
 这是一个**免费、公益、完全开源**的 AI 工具与订阅分步图文教程导航网站。所有教程均拆解成一步一图的清晰向导，帮助普通用户自己动手完成账号注册、订阅开通、AI 工具配置和云端开发，远离高价代充与信息差。
 
 ---
