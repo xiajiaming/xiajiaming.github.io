@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-11-21T14:13:08.773Z",
+  "count": 13,
+  "guides": [
+    {
+      "slug": "17-plus",
+      "category": "account",
+      "type": "账号开通",
+      "title": "ChatGPT Plus 开通",
+      "description": "菲律宾区官方网页直充，约 102.72 元/月。按账户情况分支，从付款、免税地址到生效检查。",
+      "prereq": "自己的 ChatGPT 账号和可用支付方式",
+      "keywords": "免费教程 ChatGPT GPT Plus 菲律宾 订阅 付款 免税 网页直充",
+      "path": "./guides/17-plus.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "20-gemini-student",
+      "category": "account",
+      "type": "学生优惠",
+      "title": "Gemini 学生优惠领取",
+      "description": "准备好 Google 账号后，检查地区与优惠资格，完成 SheerID 验证、领取免费 Pro，再按需升级。",
+      "prereq": "已有可登录的 Google 账号，符合当期活动资格",
+      "keywords": "免费教程 Gemini Google 谷歌 账号 改区 地区 学生优惠 SheerID 学生认证 12个月 YouTube Premium 9美元 721天",
+      "path": "./guides/20-gemini-student.html",
+      "updatedAt": "2026-11-01"
+    },
+    {
+      "slug": "28-google-account",
+      "category": "account",
+      "type": "账号注册",
+      "title": "谷歌账号注册",
+      "description": "可选电脑网页或手机 Gmail App 注册，跟着截图添加账号、填写资料，再按提示完成验证和账号检查。",
+      "prereq": "可用的电脑浏览器或官方 Gmail App，以及接收验证提示的手机",
+      "keywords": "免费教程 谷歌 Google Gmail App 手机注册 电脑网页 添加账号 创建 个人账号 邮箱 姓名 生日 密码 二维码 +86 验证",
+      "path": "./guides/28-google-account.html",
+      "updatedAt": "2026-11-01"
+    },
+    {
+      "slug": "21-google-region",
+      "category": "account",
+      "type": "账号准备",
+      "title": "谷歌账号改区",
+      "description": "账号关联地区不是美国时，走官方表单提交改区：IP 复查、免税州、原因勾选，等邮件生效。",
+      "prereq": "可登录的本人 Google 账号和教程要求的网络环境",
+      "keywords": "免费教程 谷歌 Google 账号 改区 地区 国家 关联地区 免税州 俄勒冈 表单 美国",
+      "path": "./guides/21-google-region.html",
+      "updatedAt": "2026-10-25"
+    },
+    {
+      "slug": "29-pixel-ai-pro",
+      "category": "account",
+      "type": "会员领取",
+      "title": "Pixel 渠道：Google AI Pro 六个月（学生认证之外最稳，15 元）",
+      "description": "用注册一年以上的谷歌老号完成 Pixel 认证，拿到领取链接后绑卡订阅六个月会员，再改密码、换验证器、取消自动续费。",
+      "prereq": "谷歌老号（最好注册一年以上）、Visa 或 Mastercard，以及 15 元认证积分",
+      "keywords": "免费教程 Google 谷歌 AI Pro Gemini 六个月 会员 领取 Pixel 认证 老号 两步验证 取消续费 反重力 Antigravity 家庭共享",
+      "path": "./guides/29-pixel-ai-pro.html",
+      "updatedAt": "2026-11-12"
+    },
+    {
+      "slug": "13-claude-account-env",
+      "category": "account",
+      "type": "环境配置",
+      "title": "Claude 账号环境配置",
+      "description": "从设备位置、出口线路到代理痕迹、身份与支付，按顺序把整套环境对齐一遍。",
+      "prereq": "可登录的 Claude 账号，能核对设备与网络设置",
+      "keywords": "免费教程 Claude 账号 封号 防封 设备位置 时区 线路 代理 TUN 分流 DNS WebRTC 邮件追踪器 KYC 支付",
+      "path": "./guides/13-claude-account-env.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "12-magpie",
+      "category": "tools",
+      "type": "模型管理",
+      "title": "Magpie 安装与模型切换",
+      "description": "添加 API 或订阅来源，给 AI 工具选择模型，检查用量和上下文占用。",
+      "prereq": "可用的模型 API 或受支持的订阅来源",
+      "keywords": "免费教程 Magpie yetone 模型 网关 订阅 API Claude Codex Context 上下文 路由",
+      "path": "./guides/12-magpie.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "04-muse-invite",
+      "category": "tools",
+      "type": "智能体",
+      "title": "Muse 智能体邀请与使用",
+      "description": "完成注册、兑换邀请奖励，了解使用入口与需要本人确认的操作。",
+      "prereq": "年满 18 岁、收信邮箱和可完成预授权的银行卡",
+      "keywords": "免费教程 Muse 智能体 邀请 奖励",
+      "path": "./guides/04-muse-invite.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "26-chatgpt-account-switch",
+      "category": "tools",
+      "type": "账号切换",
+      "title": "ChatGPT / Codex 账号切换",
+      "description": "用 CockpitTools 添加并授权自己的 ChatGPT 账号，一键切换 Codex 登录，核对目标账号的额度。",
+      "prereq": "需要切换的本人 OpenAI 账号和 Codex 客户端",
+      "keywords": "免费教程 ChatGPT OpenAI CockpitTools Codex 多账号 账号切换 OAuth 登录 额度 切号",
+      "path": "./guides/26-chatgpt-account-switch.html",
+      "updatedAt": "2026-10-31"
+    },
+    {
+      "slug": "16-antigravity",
+      "category": "tools",
+      "type": "本地 API",
+      "title": "Antigravity 本地 API",
+      "description": "把 Antigravity Tools 接成本地 OpenAI 兼容接口，给客户端和编辑器调用。",
+      "prereq": "可用的 Antigravity 账号与本地运行环境",
+      "keywords": "免费教程 Antigravity 反重力 Gemini 本地 API 反代 OpenAI 兼容 OAuth",
+      "path": "./guides/16-antigravity.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "14-claude-to-codex",
+      "category": "tools",
+      "type": "数据迁移",
+      "title": "Claude 被封后迁移到 Codex",
+      "description": "按数据来源备份项目与记录，导入 Codex，补齐记忆并核对接手结果。",
+      "prereq": "原项目文件、可导出的记录和 Codex 使用环境",
+      "keywords": "免费教程 Claude Codex 封号 数据迁移 备份 导出 导入 会话 记忆 项目 交接",
+      "path": "./guides/14-claude-to-codex.html",
+      "updatedAt": null
+    },
+    {
+      "slug": "27-gemini-proxy",
+      "category": "tools",
+      "type": "账号管理与本地 API",
+      "title": "Gemini 账号管理与反代",
+      "description": "用 Antigravity Manager 添加谷歌账号、启用反代服务，将 Gemini 接入 Cherry Studio 等客户端。",
+      "prereq": "可授权的本人 Google 账号和一个 API 客户端",
+      "keywords": "免费教程 Gemini Google 谷歌 账号管理 多账号 Antigravity Manager 反重力 反代 API Cherry Studio",
+      "path": "./guides/27-gemini-proxy.html",
+      "updatedAt": "2026-10-31"
+    },
+    {
+      "slug": "11-grok-orca",
+      "category": "coding",
+      "type": "远程会话",
+      "title": "Grok Bot 云电脑运行 Claude Code",
+      "description": "通过 Orca 和 Tailscale 从电脑、手机连接云端会话，配置更新后的恢复。",
+      "prereq": "支持云电脑的 Grok 账号和 Claude Code 使用资格",
+      "keywords": "免费教程 Grok Bot Orca Tailscale Claude Code 远程 手机 云电脑",
+      "path": "./guides/11-grok-orca.html",
+      "updatedAt": null
+    }
+  ]
+}

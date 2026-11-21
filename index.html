@@ -637,6 +637,7 @@ footer.foot p{margin:0;max-width:52em}
         <p data-i18n="idx.help_desc">如果有任何不懂的地方，欢迎加入我们的 Telegram 交流群一起讨论。提问时说清教程名、做到第几步、软件版本和报错，截图前先遮住邮箱、密钥、验证码和支付信息。</p>
         <div class="help-actions">
           <a class="btn btn-light-pill" href="https://t.me/+jgZw-5DzVAw0YzJl" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_tg">加入 Telegram 交流群</a>
+          <a class="btn btn-light-pill" href="https://t.me/Jamin_1bot?start=order" target="_blank" rel="noopener noreferrer">启动助手 Bot（搜教程 / 提工单）</a>
           <a class="btn btn-ghost-pill" href="https://github.com/xiajiaming/xiajiaming.github.io" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_gh">GitHub 开源仓库</a>
         </div>
       </div>
@@ -700,6 +701,7 @@ footer.foot p{margin:0;max-width:52em}
     <span data-i18n="idx.qr_caption">扫码添加本人 Telegram</span>
   </a>
   <a class="tg" href="https://t.me/+jgZw-5DzVAw0YzJl" target="_blank" rel="noopener noreferrer" data-i18n="idx.help_btn_tg">加入 Telegram 交流群</a>
+  <a class="tg" style="margin-top:8px" href="https://t.me/Jamin_1bot?start=order" target="_blank" rel="noopener noreferrer">启动助手 Bot（搜教程 / 提工单）</a>
 </div>
 
 <script>
@@ -968,7 +970,7 @@ footer.foot p{margin:0;max-width:52em}
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 8000);
     try {
-      const response = await fetch('/api/suggestions', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'PlusGuideSuggestions' }, body: JSON.stringify(payload), credentials: 'same-origin', redirect: 'error', signal: controller.signal });
+      const response = await fetch('https://plus-guide-tg-bot.plus-guide-tg-bot.workers.dev/api/suggestions', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'PlusGuideSuggestions' }, body: JSON.stringify(payload), credentials: 'omit', redirect: 'error', signal: controller.signal });
       const ct = response.headers.get('content-type') || '';
       if (!ct.includes('application/json')) throw new Error('STATIC_FALLBACK');
       const result = await response.json();
